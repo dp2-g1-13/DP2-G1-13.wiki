@@ -7,6 +7,9 @@ Se describen las siguientes historias de usuario para el sistema:
 1. #### Como arrendador quiero poder gestionar mis solicitudes de alquiler desde un mismo lugar para tener mayor comodidad a la hora de cerrar tratos con inquilinos.
     1. _Positivo_. El arrendador consulta todas sus solicitudes en el sistema.
     1. _Negativo_. El inquilino, al no ser arrendador, no puede consultar solicitudes.
+1. #### Como demandante de piso quiero poder mandar solicitudes de alquiler para poder alquilar una vivienda.
+    1. _Positivo_. El demandante escribe y envía las solicitud de alquiler al arrendador.
+    1. _Negativo_. El arrendador, al no ser demandante, no puede crear solicitudes.
 1. #### Como demandante de piso quiero que los inmuebles cuenten con un mínimo de fotos para poder elegir más fácilmente a la hora de buscar piso.
     1. _Positivo_. La vivienda se registra en el sistema con el mínimo de fotos requerido y es aceptada.
     1. _Negativo_. La vivienda, al no cumplir con el mínimo, no es aceptada por el sistema y por tanto no se puede crear.
