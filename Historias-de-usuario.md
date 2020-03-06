@@ -74,6 +74,9 @@ Se describen las siguientes historias de usuario para el sistema:
     1. _Positivo_. El usuario lista los anuncios.
     1. _Negativo_. La persona, al no estar registrada en el sistema, no puede listar los anuncios.
     1. _Negativo_. El usuario intenta listar anuncios que ya no están publicados al estar ya alquilado el piso, y no encontrará resultados.
+1. #### Como usuario de la aplicación quiero poder publicar anuncios para poder encontrar inquilinos.
+    1. _Positivo_. El usuario crea y publica un anuncio de una vivienda en alquiler o de demanda de compañeros.
+    1. _Negativo_. La persona, al no ser usuario registrado del sistema, no podrá publicar anuncios.
 1. #### Como usuario de la aplicación quiero poder publicar comentarios sobre los usuarios y viviendas existentes en el sistema para poder dar mi opinión.
     1. _Positivo_. El usuario del sistema comenta su opinión de los demás usuarios si ha tenido relación con ellos o viviendas en las que ha estado de inquilino.
     1. _Negativo_. La persona, al no ser usuario registrado del sistema, no podrá comentar acerca de usuarios o viviendas.
