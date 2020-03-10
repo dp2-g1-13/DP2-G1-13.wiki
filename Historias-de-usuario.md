@@ -89,7 +89,7 @@ Se describen las siguientes historias de usuario para el sistema:
 1. #### Como inquilino quiero poder ver las valoraciones de los inquilinos que ya residen o van a residir en el piso para poder decidir si quiero convivir con ellos.
     1. _Positivo_. Los inquilinos son valorados por sus compañeros y hosts y dichas valoraciones son publicadas en el sistema para que los inquilinos las consulten.
     1. _Negativo_. La persona, al no ser usuario registrado del sistema, no puede acceder a las valoraciones de los inquilinos.
-1. #### Como usuarios quiero que solo se puedan dejar reviews de usuarios o inmuebles con los que se haya tenido alguna relación para evitar falsas valoraciones.
+1. #### Como usuario quiero que solo se puedan realizar valoraciones de usuarios o inmuebles con los que se haya tenido alguna relación para evitar que estas sean falsas.
     1. _Positivo_. El inquilino de un inmueble intenta dejar una valoración sobre este y si puede al vivir en este.
     1. _Negativo_. Un host intenta valorar a un demandante con el que no ha tenido contacto pero no puede.
     1. _Negativo_. Un inquilino intenta valorar un inmueble en el que no ha vivido pero no puede.
