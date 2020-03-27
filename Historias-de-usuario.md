@@ -70,9 +70,8 @@ Se describen las siguientes historias de usuario para el sistema:
 1. #### Como usuario del sistema quiero tener un medio por el que comunicarme directamente con otros usuarios sin tener que proporcionar mis datos personales públicamente para proteger mi privacidad.
     1. _Positivo_. El usuario se pone en contacto con los usuarios del sistema a través de los mensajes.
     1. _Negativo_. La persona, al no ser parte del sistema como usuario registrado, no es capaz de ponerse en contacto con ningún usuario.
-1. #### Como usuario del sistema quiero poder listar todos los anuncios de pisos y de otros inquilinos para poder visualizarlos fácilmente.
+1. #### Como usuario del sistema quiero poder listar todos los anuncios de pisos para poder visualizarlos fácilmente.
     1. _Positivo_. El usuario lista los anuncios.
-    1. _Negativo_. La persona, al no estar registrada en el sistema, no puede listar los anuncios.
     1. _Negativo_. El usuario intenta listar anuncios que ya no están publicados al estar ya alquilado el piso, y no encontrará resultados.
 1. #### Como usuario de la aplicación quiero poder publicar anuncios para poder encontrar inquilinos.
     1. _Positivo_. El usuario crea y publica un anuncio de una vivienda en alquiler o de demanda de compañeros.
