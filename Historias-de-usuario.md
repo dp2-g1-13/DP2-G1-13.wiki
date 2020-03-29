@@ -21,9 +21,9 @@ Se describen las siguientes historias de usuario para el sistema:
 1. #### Como administrador quiero poder consultar los inquilinos y arrendadores con mejores valoraciones del sistema para reconocer su trabajo.
     1. _Positivo_. El administrador consulta las estadísticas que le muestran a los inquilinos y arrendadores con mejores valoraciones.
     1. _Negativo_. Un usuario sin permisos de administrador intenta acceder a las estadísticas, pero no lo consigue al no tener los permisos necesarios.
-1. #### Como administrador quiero poder revisar los perfiles y anuncios con más reportes para verificar si están o no permitidos.
-    1. _Positivo_. El administrador revisa estos perfiles o anuncios de manera satisfactoria, decidiendo si se deben eliminar o no.
-    1. _Negativo_. Un usuario sin permisos de administrador intenta revisar los reportes de los diferentes anuncios o perfiles, pero no puede hacerlo ya que no tiene los permisos suficientes.
+1. #### Como administrador quiero poder revisar los perfiles con más reportes para verificar si están o no permitidos.
+    1. _Positivo_. El administrador revisa estos perfiles de manera satisfactoria, decidiendo si se deben eliminar o no.
+    1. _Negativo_. Un usuario sin permisos de administrador intenta revisar los reportes de los diferentes perfiles, pero no puede hacerlo ya que no tiene los permisos suficientes.
 1. #### Como administrador quiero poder crear, borrar y editar los pisos del sistema para realizar las labores de gestión y mantenimiento oportunas.
     1. _Positivo_. El administrador añade, edita y elimina de manera satisfactoria la entidad del sistema.
     1. _Negativo_. Un usuario intenta añadir, eliminar o eliminar una entidad, pero no tiene permisos suficientes para realizar esas acciones, por lo que no puede realizarlas satisfactoriamente.
