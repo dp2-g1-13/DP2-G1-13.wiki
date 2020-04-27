@@ -42,10 +42,6 @@ Se describen las siguientes historias de usuario para el sistema:
     1. _Positivo_. El usuario del sistema modifica o elimina una reseña.
     1. _Negativo_. La persona, al no ser usuario registrado del sistema, no podrá modificar o eliminar una reseña.
     1. _Negativo_. El usuario, al no ser el creador de una reseña, no podrá eliminarla o modificarla.
-1. #### Como usuario de la aplicación quiero poder listar las reseñas que haya realizado sobre los usuarios o viviendas para poder gestionarlas adecuadamente.
-    1. _Positivo_. El usuario del sistema lista sus reseñas.
-    1. _Negativo_. La persona, al no ser usuario registrado del sistema, no podrá listar sus reseñas.
-    1. _Negativo_. El usuario, al no tener ninguna reseña realizada, no podrá listarlas.
 1. #### Como demandante de piso quiero que en los anuncios de las viviendas se muestren las valoraciones de otros usuarios para poder encontrar la mejor oferta.
     1. _Positivo_. Las viviendas son valoradas por los usuarios del sistema y dichas valoraciones son consultadas por los usuarios.
     1. _Negativo_. La vivienda, al no tener ninguna valoración, no podrá mostrar nada.
