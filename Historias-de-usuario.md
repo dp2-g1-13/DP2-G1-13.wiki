@@ -37,7 +37,7 @@ Se describen las siguientes historias de usuario para el sistema:
     1. _Positivo_. El usuario del sistema comenta su opinión de los demás usuarios si ha tenido relación con ellos o viviendas en las que ha estado de inquilino.
     1. _Negativo_. La persona, al no ser usuario registrado del sistema, no podrá comentar acerca de usuarios o viviendas.
     1. _Negativo_. El usuario, al no haber tenido relación con la vivienda o el inquilino al que quiere escribir una reseña, no podrá realizarla.
-1. _Negativo_. El usuario, al tener actualmente una reseña escrita sobre ese piso o usuario, no puede escribir otra.
+    1. _Negativo_. El usuario, al tener actualmente una reseña escrita sobre ese piso o usuario, no puede escribir otra.
 1. #### Como usuario de la aplicación quiero poder modificar y eliminar las reseñas que haya realizado sobre los usuarios o viviendas para poder gestionarlas adecuadamente.
     1. _Positivo_. El usuario del sistema modifica o elimina una reseña.
     1. _Negativo_. La persona, al no ser usuario registrado del sistema, no podrá modificar o eliminar una reseña.
@@ -71,7 +71,7 @@ Se describen las siguientes historias de usuario para el sistema:
     1. _Positivo_. El inquilino crea, edita y elimina las tareas relacionadas con el cuidado de su vivienda de alquiler.
     1. _Negativo_. El host, al no ser inquilino, no podrá crear, editar o completar tareas del hogar.
     1. _Negativo_. El inquilino intenta crear una tarea con una fecha pasada, lo cual no está permitido, por lo que la tarea no se crea en el sistema.
-1. _Negativo_. El inquilino intenta gestionar alguna tarea que hace referencia a otra vivienda, lo cual no está permitido y no consigue llevarlo a cabo.
+    1. _Negativo_. El inquilino intenta gestionar alguna tarea que hace referencia a otra vivienda, lo cual no está permitido y no consigue llevarlo a cabo.
 1. #### Como inquilino quiero poder listar las tareas de mi vivienda para poder visualizarlas y llevarlas a cabo.
     1. _Positivo_. El inquilino lista las tareas relacionadas con el cuidado de su vivienda de alquiler.
     1. _Negativo_. El host, al no ser inquilino, no podrá listar tareas del hogar.
