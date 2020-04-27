@@ -139,7 +139,7 @@ Se describen las siguientes historias de usuario para el sistema:
 1. #### Como usuario quiero que no se pueda eliminar del sistema un piso que aún tenga inquilinos viviendo en él para no ocasionar conflictos.
     1. _Positivo_. El arrendador elimina un piso sin inquilinos.
     1. _Negativo_. El arrendador intenta eliminar un piso en el cual aún vive algún inquilino y no se le es permitido.
-1. #### Como usuario quiero que un inquilino que viva en un piso no pueda realizar ninguna solicitud de alquiler hasta que no abandone dicha vivienda para mantener la coherencia del sistema.
+1. #### Como usuario quiero que un inquilino que viva en un piso no pueda realizar ninguna solicitud de alquiler hasta que no abandone dicha vivienda para impedir que un inquilino pueda vivir en dos viviendas simultáneamente.
     1. _Positivo_. El inquilino, que no reside en ninguna vivienda, envía una solicitud de alquiler.
     1. _Negativo_. El inquilino, quien reside ya en un piso, intenta enviar una solicitud de alquiler, pero no le es posible.
 1. #### Como usuario quiero que el resto de los usuarios del sistema no puedan acceder a mis datos personales para no revelar información sensible.
