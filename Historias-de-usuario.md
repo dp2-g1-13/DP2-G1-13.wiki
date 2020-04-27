@@ -34,9 +34,9 @@ Se describen las siguientes historias de usuario para el sistema:
     1. _Positivo_. El usuario lista los anuncios.
     1. _Negativo_. El usuario intenta listar anuncios que ya no están publicados al estar ya alquilado el piso, y no encontrará resultados.
 1. #### Como usuario de la aplicación quiero poder publicar reseñas sobre los usuarios y viviendas existentes en el sistema para poder dar mi opinión.
-    1. _Positivo_. El usuario del sistema comenta su opinión de los demás usuarios si ha tenido relación con ellos o viviendas en las que ha estado de inquilino.
+    1. _Positivo_. El usuario del sistema comenta su opinión de los demás usuarios si son compañeros de piso o de una vivienda si reside en ella.
     1. _Negativo_. La persona, al no ser usuario registrado del sistema, no podrá comentar acerca de usuarios o viviendas.
-    1. _Negativo_. El usuario, al no haber tenido relación con la vivienda o el inquilino al que quiere escribir una reseña, no podrá realizarla.
+    1. _Negativo_. El usuario, al no mantener relación con la vivienda o el inquilino al que quiere escribir una reseña, no podrá realizarla.
     1. _Negativo_. El usuario, al tener actualmente una reseña escrita sobre ese piso o usuario, no puede escribir otra.
 1. #### Como usuario de la aplicación quiero poder modificar y eliminar las reseñas que haya realizado sobre los usuarios o viviendas para poder gestionarlas adecuadamente.
     1. _Positivo_. El usuario del sistema modifica o elimina una reseña.
@@ -133,9 +133,9 @@ Se describen las siguientes historias de usuario para el sistema:
     1. _Negativo_. Un host intenta valorar a un demandante con el que no ha tenido contacto pero no puede.
     1. _Negativo_. Un inquilino intenta valorar un inmueble en el que no ha vivido pero no puede.
     1. _Negativo_. Un inquilino que no ha vivido con otro intenta dejar una valoración sobre este pero no puede al no haber tenido contacto con el mismo.
-1. #### Como usuario quiero que un usuario solo pueda realizar una reseña a cada usuario o vivienda con los que haya tenido relación para no saturar las reseñas.
-    1. _Positivo_. El usuario deja una reseña sobre otro usuario o sobre una vivienda en la que previamente no había ninguna de su autoría.
-    1. _Negativo_. Un usuario intenta volver a escribir una reseña sobre un usuario o vivienda en la que ya existe una de su autoría y no se le es permitido.
+1. #### Como usuario quiero que un usuario solo pueda realizar una reseña a cada usuario o vivienda con los que actualmente tenga relación para evitar falsas reseñas.
+    1. _Positivo_. El usuario deja una reseña sobre un usuario o vivienda con los que tiene relación.
+    1. _Negativo_. El usuario intenta escribir una reseña sobre un usuario o vivienda con los que no tiene relación y no puede llevarlo a cabo ya que no está permitido.
 1. #### Como usuario quiero que no se pueda eliminar del sistema un piso que aún tenga inquilinos viviendo en él para no ocasionar conflictos.
     1. _Positivo_. El arrendador elimina un piso sin inquilinos.
     1. _Negativo_. El arrendador intenta eliminar un piso en el cual aún vive algún inquilino y no se le es permitido.
