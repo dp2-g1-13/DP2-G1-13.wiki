@@ -1,21 +1,94 @@
 ## Historias de usuario
 Se describen las siguientes historias de usuario para el sistema:
-
+1. #### Como usuario quiero poder registrarme en el sistema con diferentes tipos de usuario para utilizar el que mejor se adapte a mis necesidades.
+    1. _Positivo_. El usuario se registra en el sistema como inquilino o como arrendador.
+    1. _Negativo_. La persona, al no completar satisfactoriamente el formulario con sus datos personales, no puede registrarse en el sistema.
+1. #### Como arrendador quiero poder introducir mis viviendas en el sistema para poder anunciarlas posteriormente.
+    1. _Positivo_. El arrendador crea una vivienda en el sistema.
+    1. _Negativo_. La persona, al no ser usuario registrado del sistema o al ser inquilino, no podrá introducir viviendas en el sistema.
+1. #### Como demandante de piso quiero que los inmuebles ofertados tengan publicada su ubicación exacta para poder llegar hasta ellos satisfactoriamente.
+    1. _Positivo_. La vivienda se registra con su ubicación exacta y es aceptada.
+    1. _Negativo_. La vivienda se rechaza al no quedar establecida su dirección exacta y válida.
+1. #### Como arrendador quiero poder publicar anuncios de mis viviendas para poder encontrar inquilinos.
+    1. _Positivo_. El arrendador crea y publica un anuncio de una vivienda en alquiler.
+    1. _Negativo_. La persona, al no ser usuario registrado del sistema o al ser inquilino, no podrá publicar anuncios.
+1. #### Como arrendador quiero poder modificar o eliminar mis viviendas del sistema para gestionarlas adecuadamente.
+    1. _Positivo_. El arrendador edita o elimina una de sus viviendas.
+    1. _Negativo_. El arrendador no podrá eliminar o editar una vivienda que no es de su propiedad.
+1. #### Como arrendador quiero poder modificar o eliminar mis anuncios del sistema para gestionarlos adecuadamente.
+    1. _Positivo_. El arrendador edita o elimina uno de sus anuncios.
+    1. _Negativo_. El arrendador no podrá eliminar o editar un anuncio que no es de su propiedad.
+1. #### Como arrendador quiero poder listar mis viviendas en el sistema para gestionarlas adecuadamente.
+    1. _Positivo_. El arrendador lista sus viviendas.
+    1. _Negativo_. El arrendador no podrá listar las viviendas que no sean de su propiedad.
+1. #### Como arrendador quiero poder listar mis anuncios en el sistema para gestionarlos adecuadamente.
+    1. _Positivo_. El arrendador lista sus anuncios.
+    1. _Negativo_. El arrendador no podrá listar los anuncios que no sean de su propiedad.
+1. #### Como usuario del sistema quiero poder ver los detalles de un anuncio y su correspondiente piso para decidir si alquilarlo.
+    1. _Positivo_. El usuario visualiza la información del piso y del anuncio.
+    1. _Negativo_. El usuario intenta visualizar la información de un piso o anuncio no publicado y no le es posible.
+1. #### Como usuario quiero poder consultar los usuarios que residen en una vivienda para poder decidir si ese piso es adecuado.
+    1. _Positivo_. Se muestra la lista de inquilinos de un piso y los usuarios consultan sus perfiles para verificar si les interesa la vivienda.
+    1. _Negativo_. La persona, al no ser usuario registrado del sistema, no puede acceder a la lista de inquilinos de los pisos.
+1. #### Como usuario del sistema quiero poder listar todos los anuncios de pisos basándome en distintos criterios de búsqueda para poder visualizarlos fácilmente.
+    1. _Positivo_. El usuario lista los anuncios.
+    1. _Negativo_. El usuario intenta listar anuncios que ya no están publicados al estar ya alquilado el piso, y no encontrará resultados.
+1. #### Como usuario de la aplicación quiero poder publicar reseñas sobre los usuarios y viviendas existentes en el sistema para poder dar mi opinión.
+    1. _Positivo_. El usuario del sistema comenta su opinión de los demás usuarios si ha tenido relación con ellos o viviendas en las que ha estado de inquilino.
+    1. _Negativo_. La persona, al no ser usuario registrado del sistema, no podrá comentar acerca de usuarios o viviendas.
+    1. _Negativo_. El usuario, al no haber tenido relación con la vivienda o el inquilino al que quiere escribir una reseña, no podrá realizarla.
+1. _Negativo_. El usuario, al tener actualmente una reseña escrita sobre ese piso o usuario, no puede escribir otra.
+1. #### Como usuario de la aplicación quiero poder modificar y eliminar las reseñas que haya realizado sobre los usuarios o viviendas para poder gestionarlas adecuadamente.
+    1. _Positivo_. El usuario del sistema modifica o elimina una reseña.
+    1. _Negativo_. La persona, al no ser usuario registrado del sistema, no podrá modificar o eliminar una reseña.
+    1. _Negativo_. El usuario, al no ser el creador de una reseña, no podrá eliminarla o modificarla.
+1. #### Como usuario de la aplicación quiero poder listar las reseñas que haya realizado sobre los usuarios o viviendas para poder gestionarlas adecuadamente.
+    1. _Positivo_. El usuario del sistema lista sus reseñas.
+    1. _Negativo_. La persona, al no ser usuario registrado del sistema, no podrá listar sus reseñas.
+    1. _Negativo_. El usuario, al no tener ninguna reseña realizada, no podrá listarlas.
+1. #### Como demandante de piso quiero que en los anuncios de las viviendas se muestren las valoraciones de otros usuarios para poder encontrar la mejor oferta.
+    1. _Positivo_. Las viviendas son valoradas por los usuarios del sistema y dichas valoraciones son consultadas por los usuarios.
+    1. _Negativo_. La vivienda, al no tener ninguna valoración, no podrá mostrar nada.
+1. #### Como usuario del sistema quiero poder consultar las valoraciones de los demás usuarios para poder decidir si esa persona se adapta a mis necesidades.
+    1. _Positivo_. Los demandantes de piso son valorados por sus compañeros y arrendadores y dichas valoraciones son publicadas en el sistema para que los usuarios las consulten.
+    1. _Negativo_. El usuario, al no haber sido valorado nunca, no mostrará ninguna reseña.
+1. #### Como demandante de piso quiero poder mandar solicitudes de alquiler para poder alquilar una vivienda.
+    1. _Positivo_. El demandante escribe y envía la solicitud de alquiler al host.
+    1. _Negativo_. El demandante no puede enviar una solicitud de alquiler de una vivienda si aún hay una solicitud de esa persona hacia dicha vivienda pendiente.
+    1. _Negativo_. El inquilino no puede enviar una solicitud de alquiler de una vivienda al estar ya viviendo en otra vivienda.
+    1. _Negativo_. El arrendador, al no ser demandante, no puede crear solicitudes.
 1. #### Como arrendador quiero poder listar las solicitudes de alquiler de mis viviendas para poder gestionarlas más fácilmente.
     1. _Positivo_. El arrendador lista las solicitudes pendientes.
     1. _Negativo_. El inquilino, al no ser arrendador, no puede listar solicitud alguna. 
 1. #### Como arrendador quiero poder aceptar o rechazar las solicitudes de alquiler de mis viviendas para poder alquilar la vivienda.
     1. _Positivo_. El arrendador acepta o rechaza las solicitudes pendientes.
     1. El inquilino, al no ser arrendador, no puede aceptar o rechazar solicitud alguna. 
-1. #### Como demandante de piso quiero poder mandar solicitudes de alquiler para poder alquilar una vivienda.
-    1. _Positivo_. El demandante escribe y envía las solicitud de alquiler al host.
-    1. _Negativo_. El demandante no puede enviar una solicitud de alquiler de una vivienda si aún hay una solicitud de esa persona hacia dicha vivienda pendiente.
-    1. _Negativo_. El inquilino no puede enviar una solicitud de alquiler de una vivienda al estar ya viviendo en otra vivienda.
-    1. _Negativo_. El arrendador, al no ser demandante, no puede crear solicitudes.
 1. #### Como arrendador quiero poder dar por finalizado un arrendamiento en mi vivienda y por consiguiente dejar constancia de que el inquilino correspondiente ya no reside en ella.
     1. _Positivo_. El arrendador da por finalizado un arrendamiento.
     1. _Negativo_. El arrendador no puede dar por finalizado un arrendamiento de una vivienda que no es suya.
     1. _Negativo_. El arrendador no puede dar por finalizado un arrendamiento que ya haya finalizado.
+1. #### Como inquilino quiero poder gestionar las tareas de mi hogar para facilitar la convivencia con los demás inquilinos.
+    1. _Positivo_. El inquilino crea, edita y elimina las tareas relacionadas con el cuidado de su vivienda de alquiler.
+    1. _Negativo_. El host, al no ser inquilino, no podrá crear, editar o completar tareas del hogar.
+    1. _Negativo_. El inquilino intenta crear una tarea con una fecha pasada, lo cual no está permitido, por lo que la tarea no se crea en el sistema.
+1. _Negativo_. El inquilino intenta gestionar alguna tarea que hace referencia a otra vivienda, lo cual no está permitido y no consigue llevarlo a cabo.
+1. #### Como inquilino quiero poder listar las tareas de mi vivienda para poder visualizarlas y llevarlas a cabo.
+    1. _Positivo_. El inquilino lista las tareas relacionadas con el cuidado de su vivienda de alquiler.
+    1. _Negativo_. El host, al no ser inquilino, no podrá listar tareas del hogar.
+    1. _Negativo_. El inquilino intenta listar las tareas de una vivienda que no es suya, y no lo consigue porque no está permitido.
+1. #### Como usuario de la aplicación quiero poder reportar usuarios que hagan un mal uso de la aplicación para poder evitar problemas y malas experiencias con el uso de esta.
+    1. _Positivo_. El usuario de la aplicación detecta un anuncio o perfil falso o que contiene spam, y consigue reportar al autor correctamente, por lo que el administrador procede a eliminar ese perfil.
+    1. _Negativo_. El usuario de la aplicación reporta a un usuario que no es falso o no contiene spam, por lo que no se elimina ese perfil.
+    1. _Negativo_. El usuario de la aplicación intenta reportar a un usuario que no existe, y por tanto no se le es permitido.
+1. #### Como usuario del sistema quiero tener un medio por el que comunicarme directamente con otros usuarios sin tener que proporcionar mis datos personales públicamente para proteger mi privacidad.
+    1. _Positivo_. El usuario se pone en contacto con los usuarios del sistema a través de los mensajes.
+    1. _Negativo_. La persona, al no ser parte del sistema como usuario registrado, no es capaz de ponerse en contacto con ningún usuario.
+1. #### Como usuario del sistema quiero poder listar mis conversaciones para poder responder a los mensajes de manera ordenada.
+    1. _Positivo_. El usuario lista sus conversaciones con otros usuarios del sistema.
+    1. _Negativo_. La persona, al no ser parte del sistema como usuario registrado, no es capaz de listar ninguna conversación.
+1. #### Como usuario del sistema quiero poder visualizar mi perfil para consultar información relevante sobre mi actividad en el sistema.
+    1. _Positivo_. El usuario visualiza su perfil correctamente y la información que haya en él.
+    1. _Negativo_. La persona, al no ser parte del sistema como usuario registrado, no es capaz de visualizar su perfil.
 1. #### Como administrador quiero poder ver el número de solicitudes totales, aceptadas y rechazadas para poder valorar el éxito de las negociaciones entabladas a través de la aplicación.
     1. _Positivo_. El administrador accede correctamente a información de las solicitudes totales, aceptadas y rechazadas.
     1. _Negativo_. Cualquier otro usuario, que no tiene rol de administrador, no puede acceder a las estadísticas de las solicitudes.
@@ -49,53 +122,29 @@ Se describen las siguientes historias de usuario para el sistema:
 1. #### Como administrador quiero poder crear, borrar y editar las direcciones del sistema para realizar las labores de gestión y mantenimiento oportunas.
     1. _Positivo_. El administrador añade, edita y elimina de manera satisfactoria la entidad del sistema.
     1. _Negativo_. Un usuario intenta añadir, eliminar o eliminar una entidad, pero no tiene permisos suficientes para realizar esas acciones, por lo que no puede realizarlas satisfactoriamente.
-1. #### Como usuario de la aplicación quiero poder reportar usuarios que hagan un mal uso de la aplicación para poder evitar problemas y malas experiencias con el uso de la misma.
-    1. _Positivo_. El usuario de la aplicación detecta un anuncio o perfil falso o que contiene spam, y consigue reportarlo correctamente, por lo que se procede a eliminar ese perfil.
-    1. _Negativo_. El usuario de la aplicación reporta un anuncio o perfil que no es falso o no contiene spam, por lo que no se elimina ese anuncio o perfil.
-1. #### Como demandante de piso quiero poder ver los detalles de un anuncio y su correspondiente piso para decidir si alquilarlo.
-    1. _Positivo_. El usuario visualiza la información del piso y del anuncio.
-    1. _Negativo_. El usuario intenta visualizar la información de un piso o anuncio no publicado y no le es posible.
 1. #### Como demandante de piso quiero que los inmuebles cuenten con un mínimo de 6 fotos para poder elegir más fácilmente a la hora de buscar piso.
     1. _Positivo_. La vivienda se registra en el sistema con el mínimo de fotos requerido y es aceptada.
     1. _Negativo_. La vivienda, al no cumplir con el mínimo, no puede ser publicada. Queda guardada como borrador hasta que se cumpla la restricción y pueda pasar a estar pública.
-1. #### Como demandante de piso quiero que los inmuebles ofertados tengan publicada su ubicación exacta para poder llegar hasta ellos satisfactoriamente.
-    1. _Positivo_. La vivienda se registra con su ubicación exacta y es aceptada.
-    1. _Negativo_. La vivienda se rechaza al no quedar establecida su dirección exacta y válida.
-1. #### Como inquilino quiero que los inmuebles ofertados tengan una descripción del mismo con información general de él de, como mínimo, 30 caracteres para poder decidir conociendo la máxima información posible.
+1. #### Como inquilino quiero que los inmuebles ofertados tengan una descripción de este con información general de, como mínimo, 30 caracteres para poder decidir conociendo la máxima información posible.
     1. _Positivo_. La vivienda se registra con su descripción y es aceptada en el sistema.
     1. _Negativo_. La vivienda no se guarda con una descripción suficiente y por tanto no puede ser publicada hasta que se rellene.
-1. #### Como inquilino quiero poder gestionar las tareas del hogar para facilitar la convivencia con los demás inquilinos.
-    1. _Positivo_. El inquilino crea, edita y elimina las tareas relacionadas con el cuidado de su vivienda de alquiler.
-    1. _Negativo_. El host, al no ser inquilino, no podrá crear, editar o completar tareas del hogar.
-    1. _Negativo_. El inquilino intenta crear una tarea con una fecha pasada, lo cual no está permitido, por lo que la tarea no se crea en el sistema.
-1. #### Como usuario del sistema quiero tener un medio por el que comunicarme directamente con otros usuarios sin tener que proporcionar mis datos personales públicamente para proteger mi privacidad.
-    1. _Positivo_. El usuario se pone en contacto con los usuarios del sistema a través de los mensajes.
-    1. _Negativo_. La persona, al no ser parte del sistema como usuario registrado, no es capaz de ponerse en contacto con ningún usuario.
-1. #### Como usuario del sistema quiero poder listar todos los anuncios de pisos para poder visualizarlos fácilmente.
-    1. _Positivo_. El usuario lista los anuncios.
-    1. _Negativo_. El usuario intenta listar anuncios que ya no están publicados al estar ya alquilado el piso, y no encontrará resultados.
-1. #### Como usuario de la aplicación quiero poder publicar anuncios para poder encontrar inquilinos.
-    1. _Positivo_. El usuario crea y publica un anuncio de una vivienda en alquiler o de demanda de compañeros.
-    1. _Negativo_. La persona, al no ser usuario registrado del sistema, no podrá publicar anuncios.
-1. #### Como usuario de la aplicación quiero poder publicar comentarios sobre los usuarios y viviendas existentes en el sistema para poder dar mi opinión.
-    1. _Positivo_. El usuario del sistema comenta su opinión de los demás usuarios si ha tenido relación con ellos o viviendas en las que ha estado de inquilino.
-    1. _Negativo_. La persona, al no ser usuario registrado del sistema, no podrá comentar acerca de usuarios o viviendas.
-    1. _Negativo_. La persona, al no haber tenido relación con la vivienda o el inquilino al que quiere escribir una 
-reseña, no podrá realizarla.
-1. #### Como demandante de piso quiero que en los anuncios de las viviendas se muestren las valoraciones de otros usuarios para poder encontrar la mejor oferta.
-    1. _Positivo_. Las viviendas son valoradas por los usuarios del sistema y dichas valoraciones son consultadas por los usuarios.
-    1. _Negativo_. La vivienda, al no tener ninguna valoración, no podrá mostrar nada.
-1. #### Como usuario del sistema quiero poder consultar las valoraciones de los demás usuarios para poder decidir si esa persona se adapta a mis necesidades.
-    1. _Positivo_. Los demandantes de piso son valorados por sus compañeros y arrendadores y dichas valoraciones son publicadas en el sistema para que los usuarios las consulten.
-    1. _Negativo_. El usuario, al no haber sido valorado nunca, no mostrará ninguna reseña.
-1. #### Como usuario quiero poder consultar los usuarios que residen en una vivienda para poder decidir si ese piso es adecuado.
-    1. _Positivo_. Se muestra la lista de inquilinos de un piso y los usuarios consultan sus perfiles para verificar si les interesa la vivienda.
-    1. _Negativo_. La persona, al no ser usuario registrado del sistema, no puede acceder a las lista de inquilinos de los pisos.
 1. #### Como usuario quiero que solo se puedan realizar valoraciones de usuarios o inmuebles con los que se haya tenido alguna relación para evitar que estas sean falsas.
     1. _Positivo_. El inquilino de un inmueble intenta dejar una valoración sobre este y si puede al vivir en este.
     1. _Negativo_. Un host intenta valorar a un demandante con el que no ha tenido contacto pero no puede.
     1. _Negativo_. Un inquilino intenta valorar un inmueble en el que no ha vivido pero no puede.
     1. _Negativo_. Un inquilino que no ha vivido con otro intenta dejar una valoración sobre este pero no puede al no haber tenido contacto con el mismo.
+1. #### Como usuario quiero que un usuario solo pueda realizar una reseña a cada usuario o vivienda con los que haya tenido relación para no saturar las reseñas.
+    1. _Positivo_. El usuario deja una reseña sobre otro usuario o sobre una vivienda en la que previamente no había ninguna de su autoría.
+    1. _Negativo_. Un usuario intenta volver a escribir una reseña sobre un usuario o vivienda en la que ya existe una de su autoría y no se le es permitido.
+1. #### Como usuario quiero que no se pueda eliminar del sistema un piso que aún tenga inquilinos viviendo en él para no ocasionar conflictos.
+    1. _Positivo_. El arrendador elimina un piso sin inquilinos.
+    1. _Negativo_. El arrendador intenta eliminar un piso en el cual aún vive algún inquilino y no se le es permitido.
+1. #### Como usuario quiero que un inquilino que viva en un piso no pueda realizar ninguna solicitud de alquiler hasta que no abandone dicha vivienda para mantener la coherencia del sistema.
+    1. _Positivo_. El inquilino, que no reside en ninguna vivienda, envía una solicitud de alquiler.
+    1. _Negativo_. El inquilino, quien reside ya en un piso, intenta enviar una solicitud de alquiler, pero no le es posible.
+1. #### Como usuario quiero que el resto de los usuarios del sistema no puedan acceder a mis datos personales para no revelar información sensible.
+    1. _Positivo_. El usuario consulta el perfil de otro usuario, pero no visualiza ninguna información sensible.
+    1. _Negativo_. El usuario consulta el perfil de otro usuario e intenta visualizar datos personales, pero no le está permitido.
 
 
 
