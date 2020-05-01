@@ -144,6 +144,9 @@ Se describen las siguientes historias de usuario para el sistema:
 1. #### Como usuario quiero que el resto de los usuarios del sistema no puedan acceder a mis datos personales para no revelar información sensible.
     1. _Positivo_. El usuario consulta el perfil de otro usuario, pero no visualiza ninguna información sensible.
     1. _Negativo_. El usuario consulta el perfil de otro usuario e intenta visualizar datos personales, pero no le está permitido.
+1. #### Como usuario quiero que un arrendador no pueda publicar más de un anuncio por cada piso que tenga registrado en el sistema, para evitar anuncios duplicados.
+    1. _Positivo_. El arrendador crea un anuncio de un piso.
+    1. _Negativo_. El arrendador intenta volver a anunciar un piso, pero no le está permitido.
 
 
 
