@@ -49,7 +49,7 @@ Se describen las siguientes historias de usuario para el sistema:
     1. _Positivo_. Los demandantes de piso son valorados por sus compañeros y arrendadores y dichas valoraciones son publicadas en el sistema para que los usuarios las consulten.
     1. _Negativo_. El usuario, al no haber sido valorado nunca, no mostrará ninguna reseña.
 1. #### Como demandante de piso quiero poder mandar solicitudes de alquiler para poder alquilar una vivienda.
-    1. _Positivo_. El demandante escribe y envía la solicitud de alquiler al host.
+    1. _Positivo_. El demandante escribe y envía la solicitud de alquiler al arrendador.
     1. _Negativo_. El demandante no puede enviar una solicitud de alquiler de una vivienda si aún hay una solicitud de esa persona hacia dicha vivienda pendiente.
     1. _Negativo_. El inquilino no puede enviar una solicitud de alquiler de una vivienda al estar ya viviendo en otra vivienda.
     1. _Negativo_. El arrendador, al no ser demandante, no puede crear solicitudes.
@@ -65,12 +65,12 @@ Se describen las siguientes historias de usuario para el sistema:
     1. _Negativo_. El arrendador no puede dar por finalizado un arrendamiento que ya haya finalizado.
 1. #### Como inquilino quiero poder gestionar las tareas de mi hogar para facilitar la convivencia con los demás inquilinos.
     1. _Positivo_. El inquilino crea, edita y elimina las tareas relacionadas con el cuidado de su vivienda de alquiler.
-    1. _Negativo_. El host, al no ser inquilino, no podrá crear, editar o completar tareas del hogar.
+    1. _Negativo_. El arrendador, al no ser inquilino, no podrá crear, editar o completar tareas del hogar.
     1. _Negativo_. El inquilino intenta crear una tarea con una fecha pasada, lo cual no está permitido, por lo que la tarea no se crea en el sistema.
     1. _Negativo_. El inquilino intenta gestionar alguna tarea que hace referencia a otra vivienda, lo cual no está permitido y no consigue llevarlo a cabo.
 1. #### Como inquilino quiero poder listar las tareas de mi vivienda para poder visualizarlas y llevarlas a cabo.
     1. _Positivo_. El inquilino lista las tareas relacionadas con el cuidado de su vivienda de alquiler.
-    1. _Negativo_. El host, al no ser inquilino, no podrá listar tareas del hogar.
+    1. _Negativo_. El arrendador, al no ser inquilino, no podrá listar tareas del hogar.
     1. _Negativo_. El inquilino intenta listar las tareas de una vivienda que no es suya, y no lo consigue porque no está permitido.
 1. #### Como usuario de la aplicación quiero poder reportar usuarios que hagan un mal uso de la aplicación para poder evitar problemas y malas experiencias con el uso de esta.
     1. _Positivo_. El usuario de la aplicación detecta un anuncio o perfil falso o que contiene spam, y consigue reportar al autor correctamente, por lo que el administrador procede a suspender ese perfil.
@@ -129,7 +129,7 @@ Se describen las siguientes historias de usuario para el sistema:
     1. _Negativo_. La vivienda no se guarda con una descripción suficiente y por tanto no puede ser publicada hasta que se rellene.
 1. #### Como usuario quiero que solo se puedan realizar valoraciones de usuarios o inmuebles con los que se haya tenido alguna relación para evitar que estas sean falsas.
     1. _Positivo_. El inquilino de un inmueble intenta dejar una valoración sobre este y si puede al vivir en este.
-    1. _Negativo_. Un host intenta valorar a un demandante con el que no ha tenido contacto pero no puede.
+    1. _Negativo_. Un arrendador intenta valorar a un demandante con el que no ha tenido contacto pero no puede.
     1. _Negativo_. Un inquilino intenta valorar un inmueble en el que no ha vivido pero no puede.
     1. _Negativo_. Un inquilino que no ha vivido con otro intenta dejar una valoración sobre este pero no puede al no haber tenido contacto con el mismo.
 1. #### Como usuario quiero que un usuario solo pueda realizar una reseña a cada usuario o vivienda con los que actualmente tenga relación para evitar falsas reseñas.
@@ -147,6 +147,9 @@ Se describen las siguientes historias de usuario para el sistema:
 1. #### Como usuario quiero que un arrendador no pueda publicar más de un anuncio por cada piso que tenga registrado en el sistema, para evitar anuncios duplicados.
     1. _Positivo_. El arrendador crea un anuncio de un piso.
     1. _Negativo_. El arrendador intenta volver a anunciar un piso, pero no le está permitido.
+1. #### Como usuario quiero que la interfaz cuente con logos y grafismos que representen el concepto de la aplicación para que la experiencia sea más completa.
+    1. _Positivo_. El usuario, al entrar en la aplicación, disfruta de los logos de la web.
+    1. _Negativo_. La persona, al no acceder a la web, no puede visualizar los grafismos de la misma.
 
 
 
