@@ -150,6 +150,19 @@ Se describen las siguientes historias de usuario para el sistema:
 1. #### Como usuario quiero que la interfaz cuente con logos y grafismos que representen el concepto de la aplicación para que la experiencia sea más completa.
     1. _Positivo_. El usuario, al entrar en la aplicación, disfruta de los logos de la web.
     1. _Negativo_. La persona, al no acceder a la web, no puede visualizar los grafismos de la misma.
+1. #### Como usuario quiero que cuando complete el registro en la web se me envíen los datos de acceso al correo especificado en mi perfil para disponer de ellos más fácilmente.
+    1. _Positivo_. El usuario, al registrarse en la aplicación, recibe en su correo sus datos de acceso.
+    1. _Negativo_. La persona, al no acceder a la web, no recibe sus datos.
+    1. _Negativo_. La persona, al haber especificado mal su correo electrónico, nunca llega a recibir su información.
+1. #### Como usuario quiero que se muestre en el mapa la ubicación de los pisos para poder visualizarla más fácilmente.
+    1. _Positivo_. El usuario, al visualizar un piso, observa en el mapa su ubicación.
+    1. _Negativo_. La persona, al no acceder a la vista de un piso, no puede observar su ubicación.
+1. #### Como usuario quiero que se autocomplete la dirección de búsqueda de anuncios para ayudarme a la hora de buscar un anuncio de un piso.
+    1. _Positivo_. El usuario, al realizar la búsqueda, recibe ayudas para especificar la dirección de búsqueda.
+    1. _Negativo_. La persona, al no realizar una búsqueda mediante los métodos ofrecidos por el sistema, no recibe dicha ayuda.
+1. #### Como usuario quiero que los anuncios buscados como resultado de una búsqueda se muestren ordenados por distancia a la dirección de la búsqueda.
+    1. _Positivo_. El usuario, al realizar la búsqueda, recibe los anuncios ordenados por distancia.
+    1. _Negativo_. La persona, al no realizar una búsqueda mediante los métodos ofrecidos por el sistema, no recibe dichos resultados ordenados.
 
 
 
