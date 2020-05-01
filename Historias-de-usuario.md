@@ -73,8 +73,8 @@ Se describen las siguientes historias de usuario para el sistema:
     1. _Negativo_. El host, al no ser inquilino, no podrá listar tareas del hogar.
     1. _Negativo_. El inquilino intenta listar las tareas de una vivienda que no es suya, y no lo consigue porque no está permitido.
 1. #### Como usuario de la aplicación quiero poder reportar usuarios que hagan un mal uso de la aplicación para poder evitar problemas y malas experiencias con el uso de esta.
-    1. _Positivo_. El usuario de la aplicación detecta un anuncio o perfil falso o que contiene spam, y consigue reportar al autor correctamente, por lo que el administrador procede a eliminar ese perfil.
-    1. _Negativo_. El usuario de la aplicación reporta a un usuario que no es falso o no contiene spam, por lo que no se elimina ese perfil.
+    1. _Positivo_. El usuario de la aplicación detecta un anuncio o perfil falso o que contiene spam, y consigue reportar al autor correctamente, por lo que el administrador procede a suspender ese perfil.
+    1. _Negativo_. El usuario de la aplicación reporta a un usuario que no es falso o no contiene spam, por lo que no se suspende ese perfil.
     1. _Negativo_. El usuario de la aplicación intenta reportar a un usuario que no existe, y por tanto no se le es permitido.
 1. #### Como usuario del sistema quiero tener un medio por el que comunicarme directamente con otros usuarios sin tener que proporcionar mis datos personales públicamente para proteger mi privacidad.
     1. _Positivo_. El usuario se pone en contacto con los usuarios del sistema a través de los mensajes.
@@ -95,8 +95,11 @@ Se describen las siguientes historias de usuario para el sistema:
     1. _Positivo_. El administrador consulta las estadísticas que le muestran a los inquilinos y arrendadores con mejores valoraciones.
     1. _Negativo_. Un usuario sin permisos de administrador intenta acceder a las estadísticas, pero no lo consigue al no tener los permisos necesarios.
 1. #### Como administrador quiero poder revisar los perfiles con más reportes para verificar si están o no permitidos.
-    1. _Positivo_. El administrador revisa estos perfiles de manera satisfactoria, decidiendo si se deben eliminar o no.
+    1. _Positivo_. El administrador revisa estos perfiles de manera satisfactoria, decidiendo si se deben suspender o no.
     1. _Negativo_. Un usuario sin permisos de administrador intenta revisar los reportes de los diferentes perfiles, pero no puede hacerlo ya que no tiene los permisos suficientes.
+1. #### Como administrador quiero poder suspender los usuarios fraudulentos basándome en los reportes recibidos para controlar la existencia de usuarios no deseados.
+    1. _Positivo_. El administrador revisa los perfiles con más reportes y los suspende.
+    1. _Negativo_. Un usuario sin permisos de administrador intenta suspender los perfiles, pero no puede hacerlo ya que no tiene los permisos suficientes.
 1. #### Como administrador quiero poder crear, borrar y editar los pisos del sistema para realizar las labores de gestión y mantenimiento oportunas.
     1. _Positivo_. El administrador añade, edita y elimina de manera satisfactoria la entidad del sistema.
     1. _Negativo_. Un usuario intenta añadir, eliminar o eliminar una entidad, pero no tiene permisos suficientes para realizar esas acciones, por lo que no puede realizarlas satisfactoriamente.
