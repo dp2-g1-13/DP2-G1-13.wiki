@@ -6,12 +6,14 @@ Se describen las siguientes historias de usuario para el sistema:
 1. #### Como arrendador quiero poder introducir mis viviendas en el sistema para poder anunciarlas posteriormente.
     1. _Positivo_. El arrendador crea una vivienda en el sistema.
     1. _Negativo_. La persona, al no ser usuario registrado del sistema o al ser inquilino, no podrá introducir viviendas en el sistema.
+    1. _Negativo_. El usuario, al estar baneado por el administrador, no puede entrar en el sistema y por tanto no podrá realizar la acción deseada.
 1. #### Como demandante de piso quiero que los inmuebles ofertados tengan publicada su ubicación exacta para poder llegar hasta ellos satisfactoriamente.
     1. _Positivo_. La vivienda se registra con su ubicación exacta y es aceptada.
     1. _Negativo_. La vivienda se rechaza al no quedar establecida su dirección exacta y válida.
 1. #### Como arrendador quiero poder publicar anuncios de mis viviendas para poder encontrar inquilinos.
     1. _Positivo_. El arrendador crea y publica un anuncio de una vivienda en alquiler.
     1. _Negativo_. La persona, al no ser usuario registrado del sistema o al ser inquilino, no podrá publicar anuncios.
+    1. _Negativo_. El usuario, al estar baneado por el administrador, no puede entrar en el sistema y por tanto no podrá realizar la acción deseada.
 1. #### Como arrendador quiero poder modificar o eliminar mis viviendas del sistema para gestionarlas adecuadamente.
     1. _Positivo_. El arrendador edita o elimina una de sus viviendas.
     1. _Negativo_. El arrendador no podrá eliminar o editar una vivienda que no es de su propiedad.
@@ -30,6 +32,7 @@ Se describen las siguientes historias de usuario para el sistema:
 1. #### Como usuario quiero poder consultar los usuarios que residen en una vivienda para poder decidir si ese piso es adecuado.
     1. _Positivo_. Se muestra la lista de inquilinos de un piso y los usuarios consultan sus perfiles para verificar si les interesa la vivienda.
     1. _Negativo_. La persona, al no ser usuario registrado del sistema, no puede acceder a la lista de inquilinos de los pisos.
+    1. _Negativo_. El usuario, al estar baneado por el administrador, no puede entrar en el sistema y por tanto no podrá realizar la acción deseada.
 1. #### Como usuario del sistema quiero poder listar todos los anuncios de pisos basándome en distintos criterios de búsqueda para poder visualizarlos fácilmente.
     1. _Positivo_. El usuario lista los anuncios.
     1. _Negativo_. El usuario intenta listar anuncios que ya no están publicados al estar ya alquilado el piso, y no encontrará resultados.
@@ -38,9 +41,11 @@ Se describen las siguientes historias de usuario para el sistema:
     1. _Negativo_. La persona, al no ser usuario registrado del sistema, no podrá comentar acerca de usuarios o viviendas.
     1. _Negativo_. El usuario, al no mantener relación con la vivienda o el inquilino al que quiere escribir una reseña, no podrá realizarla.
     1. _Negativo_. El usuario, al tener actualmente una reseña escrita sobre ese piso o usuario, no puede escribir otra.
+    1. _Negativo_. El usuario, al estar baneado por el administrador, no puede entrar en el sistema y por tanto no podrá realizar la acción deseada.
 1. #### Como usuario de la aplicación quiero poder modificar y eliminar las reseñas que haya realizado sobre los usuarios o viviendas para poder gestionarlas adecuadamente.
     1. _Positivo_. El usuario del sistema modifica o elimina una reseña.
     1. _Negativo_. La persona, al no ser usuario registrado del sistema, no podrá modificar o eliminar una reseña.
+    1. _Negativo_. El usuario, al estar baneado por el administrador, no puede entrar en el sistema y por tanto no podrá realizar la acción deseada.
     1. _Negativo_. El usuario, al no ser el creador de una reseña, no podrá eliminarla o modificarla.
 1. #### Como demandante de piso quiero que en los anuncios de las viviendas se muestren las valoraciones de otros usuarios para poder encontrar la mejor oferta.
     1. _Positivo_. Las viviendas son valoradas por los usuarios del sistema y dichas valoraciones son consultadas por los usuarios.
@@ -79,12 +84,15 @@ Se describen las siguientes historias de usuario para el sistema:
 1. #### Como usuario del sistema quiero tener un medio por el que comunicarme directamente con otros usuarios sin tener que proporcionar mis datos personales públicamente para proteger mi privacidad.
     1. _Positivo_. El usuario se pone en contacto con los usuarios del sistema a través de los mensajes.
     1. _Negativo_. La persona, al no ser parte del sistema como usuario registrado, no es capaz de ponerse en contacto con ningún usuario.
+    1. _Negativo_. El usuario, al estar baneado por el administrador, no puede entrar en el sistema y por tanto no podrá realizar la acción deseada.
 1. #### Como usuario del sistema quiero poder listar mis conversaciones para poder responder a los mensajes de manera ordenada.
     1. _Positivo_. El usuario lista sus conversaciones con otros usuarios del sistema.
     1. _Negativo_. La persona, al no ser parte del sistema como usuario registrado, no es capaz de listar ninguna conversación.
+    1. _Negativo_. El usuario, al estar baneado por el administrador, no puede entrar en el sistema y por tanto no podrá realizar la acción deseada.
 1. #### Como usuario del sistema quiero poder visualizar mi perfil para consultar información relevante sobre mi actividad en el sistema.
     1. _Positivo_. El usuario visualiza su perfil correctamente y la información que haya en él.
     1. _Negativo_. La persona, al no ser parte del sistema como usuario registrado, no es capaz de visualizar su perfil.
+    1. _Negativo_. El usuario, al estar baneado por el administrador, no puede entrar en el sistema y por tanto no podrá realizar la acción deseada.
 1. #### Como administrador quiero poder ver el número de solicitudes totales, aceptadas y rechazadas para poder valorar el éxito de las negociaciones entabladas a través de la aplicación.
     1. _Positivo_. El administrador accede correctamente a información de las solicitudes totales, aceptadas y rechazadas.
     1. _Negativo_. Cualquier otro usuario, que no tiene rol de administrador, no puede acceder a las estadísticas de las solicitudes.
@@ -97,30 +105,15 @@ Se describen las siguientes historias de usuario para el sistema:
 1. #### Como administrador quiero poder revisar los perfiles con más reportes para verificar si están o no permitidos.
     1. _Positivo_. El administrador revisa estos perfiles de manera satisfactoria, decidiendo si se deben suspender o no.
     1. _Negativo_. Un usuario sin permisos de administrador intenta revisar los reportes de los diferentes perfiles, pero no puede hacerlo ya que no tiene los permisos suficientes.
-1. #### Como administrador quiero poder suspender los usuarios fraudulentos basándome en los reportes recibidos para controlar la existencia de usuarios no deseados.
+1. #### Como administrador quiero poder suspender los usuarios fraudulentos basándome en los reportes recibidos, así como quitarles la suspensión si se requiere para controlar la existencia de usuarios no deseados.
     1. _Positivo_. El administrador revisa los perfiles con más reportes y los suspende.
     1. _Negativo_. Un usuario sin permisos de administrador intenta suspender los perfiles, pero no puede hacerlo ya que no tiene los permisos suficientes.
-1. #### Como administrador quiero poder crear, borrar y editar los pisos del sistema para realizar las labores de gestión y mantenimiento oportunas.
-    1. _Positivo_. El administrador añade, edita y elimina de manera satisfactoria la entidad del sistema.
-    1. _Negativo_. Un usuario intenta añadir, eliminar o eliminar una entidad, pero no tiene permisos suficientes para realizar esas acciones, por lo que no puede realizarlas satisfactoriamente.
-1. #### Como administrador quiero poder crear, borrar y editar los anuncios del sistema para realizar las labores de gestión y mantenimiento oportunas.
-    1. _Positivo_. El administrador añade, edita y elimina de manera satisfactoria la entidad del sistema.
-    1. _Negativo_. Un usuario intenta añadir, eliminar o eliminar una entidad, pero no tiene permisos suficientes para realizar esas acciones, por lo que no puede realizarlas satisfactoriamente.
-1. #### Como administrador quiero poder crear, borrar y editar las tareas del sistema para realizar las labores de gestión y mantenimiento oportunas.
-    1. _Positivo_. El administrador añade, edita y elimina de manera satisfactoria la entidad del sistema.
-    1. _Negativo_. Un usuario intenta añadir, eliminar o eliminar una entidad, pero no tiene permisos suficientes para realizar esas acciones, por lo que no puede realizarlas satisfactoriamente.
-1. #### Como administrador quiero poder crear, borrar y editar las solicitudes del sistema para realizar las labores de gestión y mantenimiento oportunas.
-    1. _Positivo_. El administrador añade, edita y elimina de manera satisfactoria la entidad del sistema.
-    2. _Negativo_. Un usuario intenta añadir, eliminar o eliminar una entidad, pero no tiene permisos suficientes para realizar esas acciones, por lo que no puede realizarlas satisfactoriamente.
-1. #### Como administrador quiero poder crear, borrar y editar las valoraciones del sistema para realizar las labores de gestión y mantenimiento oportunas.
-    1. _Positivo_. El administrador añade, edita y elimina de manera satisfactoria la entidad del sistema.
-    1. _Negativo_. Un usuario intenta añadir, eliminar o eliminar una entidad, pero no tiene permisos suficientes para realizar esas acciones, por lo que no puede realizarlas satisfactoriamente.
-1. #### Como administrador quiero poder crear, borrar y editar los reportes del sistema para realizar las labores de gestión y mantenimiento oportunas.
-    1. _Positivo_. El administrador añade, edita y elimina de manera satisfactoria la entidad del sistema.
-    1. _Negativo_. Un usuario intenta añadir, eliminar o eliminar una entidad, pero no tiene permisos suficientes para realizar esas acciones, por lo que no puede realizarlas satisfactoriamente.
-1. #### Como administrador quiero poder crear, borrar y editar las direcciones del sistema para realizar las labores de gestión y mantenimiento oportunas.
-    1. _Positivo_. El administrador añade, edita y elimina de manera satisfactoria la entidad del sistema.
-    1. _Negativo_. Un usuario intenta añadir, eliminar o eliminar una entidad, pero no tiene permisos suficientes para realizar esas acciones, por lo que no puede realizarlas satisfactoriamente.
+1. #### Como administrador quiero poder eliminar, listar y listar por usuario los reportes emitidos del sistema para realizar las labores de control de usuarios oportunas.
+    1. _Positivo_. El administrador elimina, lista y lista por usuarios satisfactoriamente la entidad del sistema.
+    1. _Negativo_. Un usuario intenta listar los reportes, pero no tiene permisos suficientes para realizar esas acciones, por lo que no puede realizarlas satisfactoriamente.
+1. #### Como administrador quiero poder listar los usuarios registrados en el sistema para realizar las labores de gestión y mantenimiento oportunas.
+    1. _Positivo_. El administrador lista a los usuarios del sistema.
+    1. _Negativo_. Un usuario intenta listar a los usuarios, pero no tiene permisos suficientes para realizar esas acciones, por lo que no puede realizarlas satisfactoriamente.
 1. #### Como demandante de piso quiero que los inmuebles cuenten con un mínimo de 6 fotos para poder elegir más fácilmente a la hora de buscar piso.
     1. _Positivo_. La vivienda se registra en el sistema con el mínimo de fotos requerido y es aceptada.
     1. _Negativo_. La vivienda, al no cumplir con el mínimo, no puede ser publicada. Queda guardada como borrador hasta que se cumpla la restricción y pueda pasar a estar pública.
