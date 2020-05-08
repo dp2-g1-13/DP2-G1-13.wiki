@@ -93,8 +93,8 @@ Se describen las siguientes historias de usuario para el sistema:
     1. _Positivo_. El usuario visualiza su perfil correctamente y la información que haya en él.
     1. _Negativo_. La persona, al no ser parte del sistema como usuario registrado, no es capaz de visualizar su perfil.
     1. _Negativo_. El usuario, al estar baneado por el administrador, no puede entrar en el sistema y por tanto no podrá realizar la acción deseada.
-1. #### Como administrador quiero poder ver el número de solicitudes totales, aceptadas y rechazadas para poder valorar el éxito de las negociaciones entabladas a través de la aplicación.
-    1. _Positivo_. El administrador accede correctamente a información de las solicitudes totales, aceptadas y rechazadas.
+1. #### Como administrador quiero poder ver el número de solicitudes totales para poder valorar el éxito de la aplicación.
+    1. _Positivo_. El administrador accede correctamente a información de las solicitudes totales.
     1. _Negativo_. Cualquier otro usuario, que no tiene rol de administrador, no puede acceder a las estadísticas de las solicitudes.
 1. #### Como administrador quiero poder ver el porcentaje de solicitudes aceptadas y rechazadas para poder valorar el éxito de las negociaciones.
     1. _Positivo_. El administrador accede correctamente a la información de las solicitudes.
