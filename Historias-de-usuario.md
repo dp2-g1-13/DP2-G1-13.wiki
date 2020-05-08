@@ -153,7 +153,7 @@ Se describen las siguientes historias de usuario para el sistema:
 1. #### Como usuario quiero que se autocomplete la dirección de búsqueda de anuncios para ayudarme a la hora de buscar un anuncio de un piso.
     1. _Positivo_. El usuario, al realizar la búsqueda, recibe ayudas para especificar la dirección de búsqueda.
     1. _Negativo_. La persona, al no realizar una búsqueda mediante los métodos ofrecidos por el sistema, no recibe dicha ayuda.
-1. #### Como usuario quiero que los anuncios buscados como resultado de una búsqueda se muestren ordenados por distancia a la dirección de la búsqueda.
+1. #### Como usuario quiero que los anuncios mostrados como resultado de una búsqueda se muestren ordenados por distancia a la dirección de la búsqueda.
     1. _Positivo_. El usuario, al realizar la búsqueda, recibe los anuncios ordenados por distancia.
     1. _Negativo_. La persona, al no realizar una búsqueda mediante los métodos ofrecidos por el sistema, no recibe dichos resultados ordenados.
 
