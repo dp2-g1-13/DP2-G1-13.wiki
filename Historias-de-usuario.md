@@ -58,7 +58,7 @@ Se describen las siguientes historias de usuario para el sistema:
     1. _Negativo_. El inquilino, al no ser arrendador, no puede listar solicitud alguna. 
 1. #### Como arrendador quiero poder aceptar o rechazar las solicitudes de alquiler de mis viviendas para poder alquilar la vivienda.
     1. _Positivo_. El arrendador acepta o rechaza las solicitudes pendientes.
-    1. El inquilino, al no ser arrendador, no puede aceptar o rechazar solicitud alguna. 
+    1. _Negativo_. El inquilino, al no ser arrendador, no puede aceptar o rechazar solicitud alguna. 
 1. #### Como arrendador quiero poder dar por finalizado un arrendamiento en mi vivienda y por consiguiente dejar constancia de que el inquilino correspondiente ya no reside en ella.
     1. _Positivo_. El arrendador da por finalizado un arrendamiento.
     1. _Negativo_. El arrendador no puede dar por finalizado un arrendamiento de una vivienda que no es suya.
