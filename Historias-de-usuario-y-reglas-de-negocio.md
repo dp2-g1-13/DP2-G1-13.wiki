@@ -114,16 +114,16 @@ Se describen las siguientes historias de usuario para el sistema:
 1. #### Como administrador quiero poder listar los usuarios registrados en el sistema para realizar las labores de gestión y mantenimiento oportunas.
     1. _Positivo_. El administrador lista a los usuarios del sistema.
     1. _Negativo_. Un usuario intenta listar a los usuarios, pero no tiene permisos suficientes para realizar esas acciones, por lo que no puede realizarlas satisfactoriamente.
+
+## Reglas de negocio
+Se describen las siguientes reglas de negocio para el sistema:
+
 1. #### Como demandante de piso quiero que los inmuebles cuenten con un mínimo de 6 fotos para poder elegir más fácilmente a la hora de buscar piso.
     1. _Positivo_. La vivienda se registra en el sistema con el mínimo de fotos requerido y es aceptada.
     1. _Negativo_. La vivienda, al no cumplir con el mínimo, no puede ser publicada. Queda guardada como borrador hasta que se cumpla la restricción y pueda pasar a estar pública.
 1. #### Como inquilino quiero que los inmuebles ofertados tengan una descripción de este con información general de, como mínimo, 30 caracteres para poder decidir conociendo la máxima información posible.
     1. _Positivo_. La vivienda se registra con su descripción y es aceptada en el sistema.
     1. _Negativo_. La vivienda no se guarda con una descripción suficiente y por tanto no puede ser publicada hasta que se rellene.
-
-## Reglas de negocio
-Se describen las siguientes reglas de negocio para el sistema:
-
 1. #### Como usuario quiero que solo se puedan realizar valoraciones de usuarios o inmuebles con los que se haya tenido alguna relación para evitar que estas sean falsas.
     1. _Positivo_. El inquilino de un inmueble intenta dejar una valoración sobre este y si puede al vivir en este.
     1. _Negativo_. Un arrendador intenta valorar a un demandante con el que no ha tenido contacto pero no puede.
