@@ -3,6 +3,7 @@ Se describen las siguientes historias de usuario para el sistema:
 1. #### Como usuario quiero poder registrarme en el sistema con diferentes tipos de usuario para utilizar el que mejor se adapte a mis necesidades.
     1. _Positivo_. El usuario se registra en el sistema como inquilino o como arrendador.
     1. _Negativo_. La persona, al no completar satisfactoriamente el formulario con sus datos personales, no puede registrarse en el sistema.
+    1. _Info_. Hecho por Jorge en el Sprint 2
 1. #### Como arrendador quiero poder introducir mis viviendas en el sistema para poder anunciarlas posteriormente.
     1. _Positivo_. El arrendador crea una vivienda en el sistema.
     1. _Negativo_. La persona, al no ser usuario registrado del sistema o al ser inquilino, no podrá introducir viviendas en el sistema.
