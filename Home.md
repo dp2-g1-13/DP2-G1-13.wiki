@@ -6,4 +6,4 @@ Cuenta con un sistema de valoraciones que tiene el propósito de motivar a los e
 
 ## Tabla de contenidos
 1. [Entidades](https://github.com/josferde5/DP2-G1-13/wiki/Entidades)
-1. [Historias de usuario](https://github.com/josferde5/DP2-G1-13/wiki/Historias-de-usuario)
+1. [Historias de usuario](https://github.com/josferde5/DP2-G1-13/wiki/Historias-de-usuario-y-reglas-de-negocio)
