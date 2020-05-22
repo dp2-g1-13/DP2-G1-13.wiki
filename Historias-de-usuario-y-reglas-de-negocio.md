@@ -178,11 +178,6 @@ Se describen las siguientes historias de usuario para el sistema:
     1. _Negativo_. Un usuario intenta listar a los usuarios, pero no tiene permisos suficientes para realizar esas acciones, por lo que no puede realizarlas satisfactoriamente.
     * Realizado por: **Daniel Sánchez** 
     * Sprint: **4**
-1. #### Como usuario quiero que la interfaz cuente con logos y grafismos que representen el concepto de la aplicación para que la experiencia sea más completa.
-    1. _Positivo_. El usuario, al entrar en la aplicación, disfruta de los logos de la web.
-    1. _Negativo_. La persona, al no acceder a la web, no puede visualizar los grafismos de la misma.
-    * Realizado por: **Jorge Raposo** 
-    * Sprint: **3**
 
 ## Reglas de negocio
 Se describen las siguientes reglas de negocio para el sistema:
