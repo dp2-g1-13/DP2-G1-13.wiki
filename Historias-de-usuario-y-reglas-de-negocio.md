@@ -129,12 +129,14 @@ Se describen las siguientes historias de usuario para el sistema:
     1. _Positivo_. El usuario se pone en contacto con los usuarios del sistema a través de los mensajes.
     1. _Negativo_. La persona, al no ser parte del sistema como usuario registrado, no es capaz de ponerse en contacto con ningún usuario.
     1. _Negativo_. El usuario, al estar baneado por el administrador, no puede entrar en el sistema y por tanto no podrá realizar la acción deseada.
+    1. _Negativo_. El administrador no podrá mandar mensajes a otros usuarios.
     * Realizado por: **Daniel Sánchez** 
     * Sprint: **3**
 1. #### Como usuario del sistema quiero poder listar mis conversaciones para poder responder a los mensajes de manera ordenada.
     1. _Positivo_. El usuario lista sus conversaciones con otros usuarios del sistema.
     1. _Negativo_. La persona, al no ser parte del sistema como usuario registrado, no es capaz de listar ninguna conversación.
     1. _Negativo_. El usuario, al estar baneado por el administrador, no puede entrar en el sistema y por tanto no podrá realizar la acción deseada.
+    1. _Negativo_. El administrador no podrá recibir mensajes, ni por lo tanto, listarlos.
     * Realizado por: **Daniel Sánchez** 
     * Sprint: **3**
 1. #### Como usuario del sistema quiero poder visualizar mi perfil para consultar información relevante sobre mi actividad en el sistema.
