@@ -1,0 +1,21 @@
+* **Nivel de acabado presentado**
+
+El nivel de acabado presentado en este Sprint es de 10 puntos.
+
+* **Justificación de cómo se han ido consiguiendo los requisitos del nivel**
+**señalado y de qué ha hecho cada pareja**
+
+En nuestro caso, al ser un grupo de 3 personas, nos hemos organizado individualmente. Comenzamos con la implementación de la aplicación de nivel 2 en Spring, siguiendo como base las historias de usuario y los requisitos funcionales. Primero fueron las entidades y sus relaciones y posteriormente se fueron implementando funcionalidades hasta el 66% de historias de usuarios implementadas (aunque realmente conseguimos implementar un poco más). Una vez implementadas las funcionalidades, realizamos los tests unitarios al código, procurando un buen coverage. Por último configuramos TravisCI en el proyecto.
+Cabe destacar la utilización de pruebas unitarias parametrizadas y que implementamos varias APIs externas.
+
+Lo que ha realizado cada uno está señalado en cada una de las historias de usuario de la wiki de este proyecto. Se incluyen en la historia realizada tanto la implementación como los tests de dicha historia.
+
+* **Análisis retrospectivo del sprint, incluyendo una reflexión de cómo ha ido el sprint**
+**por parte del grupo en general y de cada pareja en particular y los esfuerzos (en**
+**horas) dedicadas por cada miembro del equipo**
+
+En general el Sprint ha ido bien ya que fuimos siempre muy conscientes de que tendríamos que dedicar más tiempo que grupos mayores y que la implementación del sistema es la parte en la que se fundamentaría luego el resto del trabajo (las pruebas), por lo que dedicamos mucho esfuerzo y tiempo en completar lo mejor posible este Sprint. Gracias a ello, incluso conseguimos implementar más del porcentaje de historias de usuario requerido, adelantando así trabajo de siguientes Sprints, lo cual siempre es beneficioso.
+
+Reflexión Daniel Sánchez: 
+Reflexión José Ramón Fernández:
+Reflexión Jorge Raposo: Hemos puesto mucho esfuerzo en confeccionar muy bien las historias de usuario, ya que deben ser claras y sin contradicciones, para describir el sistema lo más fielmente posible. La implementación, por tanto, ha sido relativamente sencilla, aunque al principio tuve que acostumbrarme a usar Spring. Horas invertidas: 34h.
