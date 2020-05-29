@@ -1,0 +1,22 @@
+* **Nivel de acabado presentado**
+
+El nivel de acabado presentado en este Sprint es de 10 puntos.
+
+* **Justificación de cómo se han ido consiguiendo los requisitos del nivel**
+**señalado y de qué ha hecho cada pareja**
+
+Comenzamos con la implementación de funcionalidades hasta el 85% de historias de usuarios implementadas (aunque realmente conseguimos implementar un poco más). Una vez implementadas las nuevas funcionalidades, les realizamos los tests unitarios correspondientes. Una vez hecho, proseguimos con las pruebas de integración (también a un servicio externo), las pruebas end-to-end a los controladores tanto usando la base de datos mysql como la h2, y por último, las pruebas de interfaz de usuario utilizando cucumber en todas ellas.
+
+Lo que ha realizado cada uno está señalado en cada una de las historias de usuario de la wiki de este proyecto. Se incluyen en la historia realizada tanto la implementación como los tests de dicha historia.
+
+* **Análisis retrospectivo del sprint, incluyendo una reflexión de cómo ha ido el sprint**
+**por parte del grupo en general y de cada pareja en particular y los esfuerzos (en**
+**horas) dedicadas por cada miembro del equipo**
+
+Este Sprint también ha resultado satisfactorio ya que no nos hemos encontrado con muchos problemas a la hora de realizar los tests. También hemos tenido más tiempo para hacerlos debido a que en el Sprint anterior adelantamos un poco el trabajo. Ha sido muy importante repartir bien el trabajo entre el grupo y ayudarnos mutuamente para conseguir la máxima calidad en el código desarrollado.
+
+Reflexión Daniel Sánchez: 
+
+Reflexión José Ramón Fernández:
+
+Reflexión Jorge Raposo: En este Sprint nos hemos centrado en hacer pruebas al código, y en mi caso quedé muy satisfecho ya que el código se comportó acorde a lo esperado y no tuvimos que arreglar a penas errores. También considero muy utiles los tests de UI con cucumber, ya que son muy intuitivos de construir y prueban el sistema tal y como va a ser usado. Lo malo es que aún habiendo puesto tanto hincapié en realizar las historias de usuario lo mejor posible, hemos tenido que rehacer y ajustar algunas para que el sistema sea consistente y tenga sentido en todos sus ámbitos, lo cual nos quitó un poco de tiempo. Horas invertidas: 28h.
