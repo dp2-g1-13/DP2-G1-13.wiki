@@ -5,7 +5,7 @@ El nivel de acabado presentado en este Sprint es de 10 puntos.
 * **Justificación de cómo se han ido consiguiendo los requisitos del nivel**
 **señalado y de qué ha hecho cada pareja**
 
-Comenzamos con la implementación de funcionalidades hasta el 85% de historias de usuarios implementadas (aunque realmente conseguimos implementar un poco más). Una vez implementadas las nuevas funcionalidades, les realizamos los tests unitarios correspondientes. Una vez hecho, proseguimos con las pruebas de integración (también a un servicio externo), las pruebas end-to-end a los controladores tanto usando la base de datos mysql como la h2, y por último, las pruebas de interfaz de usuario utilizando cucumber en todas ellas.
+Comenzamos con la implementación de funcionalidades hasta el 85% de historias de usuarios implementadas (aunque realmente conseguimos implementar un poco más). Una vez implementadas las nuevas funcionalidades, les realizamos los tests unitarios correspondientes. Una vez hecho, proseguimos con las pruebas de integración (también a un servicio externo), las pruebas end-to-end a los controladores usando  tanto la base de datos mysql como la h2, y por último, las pruebas de interfaz de usuario utilizando cucumber en todas ellas.
 
 Lo que ha realizado cada uno está señalado en cada una de las historias de usuario de la wiki de este proyecto. Se incluyen en la historia realizada tanto la implementación como los tests de dicha historia.
 
