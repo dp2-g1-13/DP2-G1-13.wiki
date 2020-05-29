@@ -17,5 +17,7 @@ Lo que ha realizado cada uno está señalado en cada una de las historias de usu
 En general el Sprint ha ido bien ya que fuimos siempre muy conscientes de que tendríamos que dedicar más tiempo que grupos mayores y que la implementación del sistema es la parte en la que se fundamentaría luego el resto del trabajo (las pruebas), por lo que dedicamos mucho esfuerzo y tiempo en completar lo mejor posible este Sprint. Gracias a ello, incluso conseguimos implementar más del porcentaje de historias de usuario requerido, adelantando así trabajo de siguientes Sprints, lo cual siempre es beneficioso.
 
 Reflexión Daniel Sánchez: 
+
 Reflexión José Ramón Fernández:
+
 Reflexión Jorge Raposo: Hemos puesto mucho esfuerzo en confeccionar muy bien las historias de usuario, ya que deben ser claras y sin contradicciones, para describir el sistema lo más fielmente posible. La implementación, por tanto, ha sido relativamente sencilla, aunque al principio tuve que acostumbrarme a usar Spring. Horas invertidas: 34h.
