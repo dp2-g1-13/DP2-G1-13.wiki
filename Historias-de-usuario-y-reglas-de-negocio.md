@@ -124,7 +124,7 @@ Se describen las siguientes historias de usuario para el sistema:
     1. _Negativo_. El usuario de la aplicación reporta a un usuario que no es falso o no contiene spam, por lo que no se suspende ese perfil.
     1. _Negativo_. El usuario de la aplicación intenta reportar a un usuario que no existe, y por tanto no se le es permitido.
     1. _Negativo_. El administrador no podrá reportar a otros usuarios.
-    * Realizado por: **Daniel Sánchez** 
+    * Realizado por: **Jorge Raposo y Daniel Sánchez** 
     * Sprint: **2**
 1. #### Como usuario del sistema quiero tener un medio por el que comunicarme directamente con otros usuarios sin tener que proporcionar mis datos personales públicamente para proteger mi privacidad.
     1. _Positivo_. El usuario se pone en contacto con los usuarios del sistema a través de los mensajes.
