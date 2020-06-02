@@ -18,6 +18,6 @@ En general el Sprint ha ido bien ya que fuimos siempre muy conscientes de que te
 
 Reflexión Daniel Sánchez: 
 
-Reflexión José Ramón Fernández:
+Reflexión José Ramón Fernández: El trabajo realizado con las historias de usuario en el sprint anterior hizo que la implementación de las historias seleccionadas para este sprint fuera muy sencillo, ya que estaba muy claro qué debíamos implementar. La única dificultad que he encontrado ha sido el framework, ya que es la primera vez que lo he usado de manera pura, por lo que he tenido que acostumbrarme a él. Ya había realizado tests con JUnit anteriormente, y Mockito me ha resultado muy fácil de utilizar, por lo que no he tenido más dificultades en este sprint. Horas invertidas: 38 horas. 
 
 Reflexión Jorge Raposo: Hemos puesto mucho esfuerzo en confeccionar muy bien las historias de usuario, ya que deben ser claras y sin contradicciones, para describir el sistema lo más fielmente posible. La implementación, por tanto, ha sido relativamente sencilla, aunque al principio tuve que acostumbrarme a usar Spring. Horas invertidas: 34h.
