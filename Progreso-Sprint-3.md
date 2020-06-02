@@ -17,6 +17,6 @@ Este Sprint también ha resultado satisfactorio ya que no nos hemos encontrado c
 
 Reflexión Daniel Sánchez: 
 
-Reflexión José Ramón Fernández:
+Reflexión José Ramón Fernández: Como en el sprint anterior adelantamos bastante trabajo, al implementar más de lo requerido, en este sprint hemos tenido menos carga de trabajo, lo cual personalmente he agradecido. Estoy muy contento porque hemos terminado con toda la implementación del sistema, y por tanto con todos los tests unitarios, así como los tests que había que realizar para este sprint: integración, E2E, y tests de UI. Personalmente, la dificultad principal ha sido la implementación de los tests de UI, ya que no ha tenido nada que ver con cualquier otro tests que haya hecho nunca. Horas invertidas: 27 horas.
 
 Reflexión Jorge Raposo: En este Sprint nos hemos centrado en hacer pruebas al código, y en mi caso quedé muy satisfecho ya que el código se comportó acorde a lo esperado y no tuvimos que arreglar a penas errores. También considero muy utiles los tests de UI con cucumber, ya que son muy intuitivos de construir y prueban el sistema tal y como va a ser usado. Lo malo es que aún habiendo puesto tanto hincapié en realizar las historias de usuario lo mejor posible, hemos tenido que rehacer y ajustar algunas para que el sistema sea consistente y tenga sentido en todos sus ámbitos, lo cual nos quitó un poco de tiempo. Horas invertidas: 28h.
