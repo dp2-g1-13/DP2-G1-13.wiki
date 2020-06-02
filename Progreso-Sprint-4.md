@@ -17,6 +17,6 @@ Este Sprint es el que hemos realizado con mayores complicaciones, fundamentalmen
 
 Reflexión Daniel Sánchez: 
 
-Reflexión José Ramón Fernández:
+Reflexión José Ramón Fernández: Los tests de rendimiento nos han permitido encontrar un error generalizado en todo el sistema, el cual hemos solucionado aplicando el análisis de profiling a ciertas historias de usuario. El rendimiento ha mejorado exponencialmente gracias a estos procedimientos. No he encontrado problemas al realizar los tests de rendimiento ni el profiling, ya que aunque son herramientas que nunca he usado, son bastante intuitivas y sencillas; además, Scala es bastante parecido a Java, así que no ha sido complicado usar y modificar esos scripts. Las refactorizaciones de código tampoco ha sido un problema, ya que las hemos visto en otra asignatura, por lo que ya estaba familizarizado con el tema. Horas invertidas: 29 horas.
 
 Reflexión Jorge Raposo: Gracias a aplicar el profiling, hemos podido detectar las consultas abusivas a la base de datos y ponerle arreglo, lo cual ha mejorado enormemente el rendimiento del sistema en general. También poseemos ahora un código con mayor calidad por la refactorización realizada siguiendo el criterio de Sonar Cloud. Si que es verdad que nos hubiera gustado contar con más tiempo, ya que debido a la situación excepcional vivida nos hemos visto abrumados con mucha carga de trabajo por parte de esta y otras asignaturas. Horas invertidas: 35h.
