@@ -15,7 +15,7 @@ Este Sprint ha sido realizado en conjunto, ya que es necesario que todos los mie
 
 El primer Sprint ha sido llevado a cabo sin problemas. Como ya habíamos trabajado juntos en otros proyectos, teníamos clara la nota que buscábamos y la envergadura que queríamos conseguir. Gracias a eso, encontramos una idea de sistema que nos convenció y con la ayuda de la tutora en clases de laboratorio pudimos confeccionar una descripción más o menos acertada de lo que iba a ser el sistema final, con sus entidades y las historias de usuario. 
 
-Reflexión Daniel Sánchez: De este primer sprint no hay mucho que comentar, ya estábamos familiarizados con las tecnologías que íbamos a usar y ya habíamos trabajado juntos en otros proyectos por lo que la organización y el conseguir una idea para el proyecto fue sencilla, y pudimos empezar a trabajar en ella rápidamente y sin problemas.
+Reflexión Daniel Sánchez: De este primer sprint no hay mucho que comentar, ya estábamos familiarizados con las tecnologías que íbamos a usar y ya habíamos trabajado juntos en otros proyectos por lo que la organización y el conseguir una idea para el proyecto fue sencilla, y pudimos empezar a trabajar en ella rápidamente y sin problemas.  Horas invertidas: ~10h.
 
 Reflexión José Ramón Fernández: Comenzar con el desarrollo del proyecto en este sprint fue muy fácil ya que hemos trabajado juntos en proyectos anteriores. Esto hizo, además, que encontrar una idea para implementar algo diferente a Petclinic fuera una tarea rápida y sencilla. También habíamos trabajado antes en otros proyectos con la licitación de requisitos e historias de usuario, así que no encontramos muchos problemas a la hora de realizar esta tarea. Horas invertidas: 9 horas. 
 
