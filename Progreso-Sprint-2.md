@@ -16,7 +16,7 @@ Lo que ha realizado cada uno está señalado en cada una de las historias de usu
 
 En general el Sprint ha ido bien ya que fuimos siempre muy conscientes de que tendríamos que dedicar más tiempo que grupos mayores y que la implementación del sistema es la parte en la que se fundamentaría luego el resto del trabajo (las pruebas), por lo que dedicamos mucho esfuerzo y tiempo en completar lo mejor posible este Sprint. Gracias a ello, incluso conseguimos implementar más del porcentaje de historias de usuario requerido, adelantando así trabajo de siguientes Sprints, lo cual siempre es beneficioso.
 
-Reflexión Daniel Sánchez: 
+Reflexión Daniel Sánchez: En este sprint realizamos la mayor parte de tareas de planificación, como las historias y diagramas de clases para el diseño de la aplicación, siempre intentado hacerlas lo mejor posible para reducir los problemas a la hora de plasmar las ideas en el código. Cuando ya acabamos con estas tareas, nos pusimos a implementar las primeras historias, de las cuales implementamos más de las planeadas para este sprint, y los respectivos test unitarios, sin demasiados problemas. Horas invertidas: ~45h.
 
 Reflexión José Ramón Fernández: El trabajo realizado con las historias de usuario en el sprint anterior hizo que la implementación de las historias seleccionadas para este sprint fuera muy sencillo, ya que estaba muy claro qué debíamos implementar. La única dificultad que he encontrado ha sido el framework, ya que es la primera vez que lo he usado de manera pura, por lo que he tenido que acostumbrarme a él. Ya había realizado tests con JUnit anteriormente, y Mockito me ha resultado muy fácil de utilizar, por lo que no he tenido más dificultades en este sprint. Horas invertidas: 38 horas. 
 
