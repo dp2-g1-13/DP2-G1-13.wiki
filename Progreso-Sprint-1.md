@@ -17,6 +17,6 @@ El primer Sprint ha sido llevado a cabo sin problemas. Como ya habíamos trabaja
 
 Reflexión Daniel Sánchez: De este primer sprint no hay mucho que comentar, ya estábamos familiarizados con las tecnologías que íbamos a usar y ya habíamos trabajado juntos en otros proyectos por lo que la organización y el conseguir una idea para el proyecto fue sencilla, y pudimos empezar a trabajar en ella rápidamente y sin problemas.
 
-Reflexión José Ramón Fernández:
+Reflexión José Ramón Fernández: Comenzar con el desarrollo del proyecto en este sprint fue muy fácil ya que hemos trabajado juntos en proyectos anteriores. Esto hizo, además, que encontrar una idea para implementar algo diferente a Petclinic fuera una tarea rápida y sencilla. También habíamos trabajado antes en otros proyectos con la licitación de requisitos e historias de usuario, así que no encontramos muchos problemas a la hora de realizar esta tarea. Horas invertidas: 9 horas. 
 
 Reflexión Jorge Raposo: Gracias a poder disfrutar de clases presenciales, encontrar juntos una idea que nos resultara interesante a todos no fue una tarea muy complicada. Una vez encontrada, nos pusimos manos a la obra para diseñar todo el entorno del sistema alrededor de esa idea. Horas invertidas: ~10h.
